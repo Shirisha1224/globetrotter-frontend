@@ -1,0 +1,187 @@
+export function LoginSignupScreen({ onNext }) {
+return (
+<div className="min-h-screen flex items-center justify-center bg-slate-100">
+<div className="bg-white p-6 rounded-xl shadow w-96">
+<h1 className="text-2xl font-bold">GlobeTrotter</h1>
+<input className="mt-4 w-full border p-2 rounded" placeholder="Email" />
+<input className="mt-2 w-full border p-2 rounded" type="password" placeholder="Password" />
+<button onClick={onNext} className="mt-4 w-full bg-slate-800 text-white py-2 rounded">
+Login / Signup
+</button>
+<p className="mt-2 text-xs text-slate-500">Forgot password?</p>
+</div>
+</div>
+);
+}
+export function DashboardScreen({ onNext }) {
+return (
+<div className="p-6">
+<h2 className="text-2xl font-bold">Welcome Back 👋</h2>
+<p className="text-slate-500">Upcoming trips & inspiration</p>
+<div className="mt-4 grid grid-cols-2 gap-4">
+<div className="border p-4 rounded">Paris • 5 Days</div>
+<div className="border p-4 rounded">Tokyo • 7 Days</div>
+</div>
+<button onClick={onNext} className="mt-6 bg-slate-800 text-white px-4 py-2 rounded">
+Plan New Trip
+</button>
+</div>
+);
+}
+slate-800 text-white py-2 rounded">
+          Login / Signup
+        </button>
+        <p className="mt-2 text-xs text-slate-500">Forgot password?</p>
+      </div>
+    </div>
+  );
+}
+
+
+
+export function CreateTripScreen({ onNext }) {
+  return (
+    <div className="p-6">
+      <h2 className="text-xl font-semibold">Create New Trip</h2>
+      <input className="mt-4 w-full border p-2 rounded" placeholder="Trip Name" />
+      <input type="date" className="mt-2 w-full border p-2 rounded" />
+      <input type="date" className="mt-2 w-full border p-2 rounded" />
+      <textarea className="mt-2 w-full border p-2 rounded" placeholder="Trip Description" />
+      <button onClick={onNext} className="mt-4 bg-slate-800 text-white px-4 py-2 rounded">
+        Save Trip
+      </button>
+    </div>
+  );
+}
+
+
+export function MyTripsScreen({ onNext }) {
+  return (
+    <div className="p-6">
+      <h2 className="text-xl font-semibold">My Trips</h2>
+      <div className="mt-4 space-y-3">
+        <div className="border p-3 rounded flex justify-between">Europe Tour <button onClick={onNext}>View</button></div>
+        <div className="border p-3 rounded flex justify-between">Asia Trip <button onClick={onNext}>View</button></div>
+      </div>
+    </div>
+  );
+}
+
+export function ItineraryBuilderScreen({ onNext }) {
+  return (
+    <div className="p-6">
+      <h2 className="text-xl font-semibold">Build Itinerary</h2>
+      <button className="mt-4 border px-4 py-2 rounded">Add Stop</button>
+      <div className="mt-4 border rounded p-3">Rome • 2 Days • Activities</div>
+      <button onClick={onNext} className="mt-4 bg-slate-800 text-white px-4 py-2 rounded">Continue</button>
+    </div>
+  );
+}
+
+
+export function ItineraryViewScreen({ onNext }) {
+  return (
+    <div className="p-6">
+      <h2 className="text-xl font-semibold">Itinerary View</h2>
+      <div className="mt-4">Day 1: Arrival & Sightseeing</div>
+      <div>Day 2: Museums</div>
+      <button onClick={onNext} className="mt-4 bg-slate-800 text-white px-4 py-2 rounded">Next</button>
+    </div>
+  );
+}
+
+
+export function CitySearchScreen({ onNext }) {
+  return (
+    <div className="p-6">
+      <h2 className="text-xl font-semibold">Search Cities</h2>
+      <input className="mt-4 w-full border p-2 rounded" placeholder="Search city" />
+      <div className="mt-4 border p-3 rounded">Barcelona • Cost Index: Medium</div>
+      <button onClick={onNext} className="mt-4 bg-slate-800 text-white px-4 py-2 rounded">Add City</button>
+    </div>
+  );
+}
+
+
+export function ActivitySearchScreen({ onNext }) {
+  return (
+    <div className="p-6">
+      <h2 className="text-xl font-semibold">Activities</h2>
+      <div className="mt-4 border p-3 rounded">City Tour • $40</div>
+      <div className="mt-2 border p-3 rounded">Food Walk • $25</div>
+      <button onClick={onNext} className="mt-4 bg-slate-800 text-white px-4 py-2 rounded">Continue</button>
+    </div>
+  );
+}
+
+
+export function BudgetScreen({ onNext }) {
+  return (
+    <div className="p-6">
+      <h2 className="text-xl font-semibold">Trip Budget</h2>
+      <ul className="mt-4 text-slate-600">
+        <li>Stay: $500</li>
+        <li>Transport: $300</li>
+        <li>Activities: $200</li>
+      </ul>
+      <button onClick={onNext} className="mt-4 bg-slate-800 text-white px-4 py-2 rounded">Next</button>
+    </div>
+  );
+}
+
+
+export function TimelineScreen({ onNext }) {
+  return (
+    <div className="p-6">
+      <h2 className="text-xl font-semibold">Trip Timeline</h2>
+      <div className="mt-4 border rounded p-4">Calendar / Timeline Placeholder</div>
+      <button onClick={onNext} className="mt-4 bg-slate-800 text-white px-4 py-2 rounded">Next</button>
+    </div>
+  );
+}
+
+
+export function PublicTripScreen({ onNext }) {
+  return (
+    <div className="p-6">
+      <h2 className="text-xl font-semibold">Public Trip Page</h2>
+      <p className="mt-2 text-slate-500">Shareable itinerary (read-only)</p>
+      <button onClick={onNext} className="mt-4 bg-slate-800 text-white px-4 py-2 rounded">Copy Trip</button>
+    </div>
+  );
+}
+
+
+export function ProfileScreen() {
+  return (
+    <div className="p-6">
+      <h2 className="text-xl font-semibold">Profile & Settings</h2>
+      <input className="mt-4 w-full border p-2 rounded" placeholder="Name" />
+      <input className="mt-2 w-full border p-2 rounded" placeholder="Email" />
+      <button className="mt-4 bg-red-600 text-white px-4 py-2 rounded">Delete Account</button>
+    </div>
+  );
+}
+
+
+export function GlobeTrotterFlow() {
+  const [step, setStep] = useState(1);
+  const next = () => setStep((s) => s + 1);
+
+  const screens = {
+    1: <LoginSignupScreen onNext={next} />,
+    2: <DashboardScreen onNext={next} />,
+    3: <CreateTripScreen onNext={next} />,
+    4: <MyTripsScreen onNext={next} />,
+    5: <ItineraryBuilderScreen onNext={next} />,
+    6: <ItineraryViewScreen onNext={next} />,
+    7: <CitySearchScreen onNext={next} />,
+    8: <ActivitySearchScreen onNext={next} />,
+    9: <BudgetScreen onNext={next} />,
+    10: <TimelineScreen onNext={next} />,
+    11: <PublicTripScreen onNext={next} />,
+    12: <ProfileScreen />,
+  };
+
+  return screens[step];
+}
